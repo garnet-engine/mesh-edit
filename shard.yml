@@ -1,0 +1,13 @@
+name: garnet-mesh-edit
+version: 0.1.0
+crystal: ">= 1.19.1"
+license: MIT
+description: Editable half-edge polygon meshes for Garnet - modeling operations with chunked copy-on-write undo, selections, UV unwrapping and packing, MikkTSpace tangents, and runtime/GLB conversion
+
+dependencies:
+  garnet-model:
+    github: garnet-engine/model
+    branch: main
+  garnet-math:
+    github: garnet-engine/math
+    branch: main

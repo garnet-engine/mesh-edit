@@ -1,0 +1,28 @@
+require "json"
+require "base64"
+require "random/secure"
+require "garnet-math"
+require "garnet-model"
+require "./garnet-mesh-edit/vec"
+require "./garnet-mesh-edit/mesh"
+require "./garnet-mesh-edit/normals"
+require "./garnet-mesh-edit/validate"
+require "./garnet-mesh-edit/triangulate"
+require "./garnet-mesh-edit/mikktspace"
+require "./garnet-mesh-edit/primitives"
+require "./garnet-mesh-edit/tools/basic"
+require "./garnet-mesh-edit/tools/extrude"
+require "./garnet-mesh-edit/tools/bevel"
+require "./garnet-mesh-edit/tools/cut"
+require "./garnet-mesh-edit/tools/subdivide"
+require "./garnet-mesh-edit/selection"
+require "./garnet-mesh-edit/uv"
+require "./garnet-mesh-edit/export"
+require "./garnet-mesh-edit/glb"
+require "./garnet-mesh-edit/operations"
+require "./garnet-mesh-edit/document"
+
+# Editable polygon meshes for Garnet editor modes. See README.md.
+module Garnet::MeshEdit
+  VERSION = "0.1.0"
+end

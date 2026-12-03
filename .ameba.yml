@@ -1,0 +1,31 @@
+Globs:
+  - "src/**/*.cr"
+  - "spec/**/*.cr"
+
+Excluded:
+  - lib/**
+
+Version: "1.7.0"
+
+# Geometry code names faces, edges, vertices, corners, points and
+# parameters with single letters (f, e, v, c, p, t, u, ...), as the
+# literature does.
+Naming/BlockParameterName:
+  AllowedNames: [_, a, b, c, d, e, f, g, h, i, j, k, m, n, o, p, q, r, s, t, u, v, w, x, y, z, l, dx, dy, dz, ex, io, ws, op, tx, id, ip, k1, k2, v1, v2, uv]
+
+# Mesh algorithms and the operation dispatcher branch on many cases.
+Metrics/CyclomaticComplexity:
+  Excluded:
+    - src/garnet-mesh-edit/document.cr
+    - src/garnet-mesh-edit/glb.cr
+    - src/garnet-mesh-edit/mikktspace.cr
+    - src/garnet-mesh-edit/tools/*.cr
+    - src/garnet-mesh-edit/uv.cr
+    - src/garnet-mesh-edit/validate.cr
+    - src/garnet-mesh-edit/mesh.cr
+    - src/garnet-mesh-edit/export.cr
+    - src/garnet-mesh-edit/primitives.cr
+    - src/garnet-mesh-edit/triangulate.cr
+    - src/garnet-mesh-edit/selection.cr
+    - src/garnet-mesh-edit/normals.cr
+    - src/garnet-mesh-edit/operations.cr
